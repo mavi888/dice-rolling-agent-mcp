@@ -1,0 +1,19 @@
+{
+  "name": "mcp-dice-tests",
+  "version": "1.0.0",
+  "description": "Tests for MCP Dice Server and Agent",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test:agent": "node dist/test_dice_agent.js",
+    "test:mcp": "node dist/test_mcp_dice.js",
+    "test": "npm run build && npm run test:mcp && npm run test:agent"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "dotenv": "^16.0.0"
+  }
+}

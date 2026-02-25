@@ -1,0 +1,16 @@
+*.d.ts
+*.js
+node_modules
+
+# Environment variables
+.env
+test/.env
+
+# CDK asset staging directory
+.cdk.staging
+cdk.out
+cdk.context.json
+package-lock.json
+bin/dice-rolling-agent-mcp.js
+lib/mcp-dice-stack.js
+.vscode/settings.json

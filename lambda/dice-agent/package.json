@@ -1,0 +1,13 @@
+{
+  "name": "dice-agent",
+  "version": "1.0.0",
+  "type": "module",
+  "dependencies": {
+    "@strands-agents/sdk": "^0.2.1",
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
